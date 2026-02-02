@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FF4081</color>
+    <color name="active">#4CAF50</color>
+    <color name="background">#F5F5F5</color>
+    <color name="black">#FF000000</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="divider">#BDBDBD</color>
+    <color name="education">#4CAF50</color>
+    <color name="entertainment">#9C27B0</color>
+    <color name="ic_launcher_background">#EAE9E9</color>
+    <color name="limit_reached">#F44336</color>
+    <color name="limit_safe">#FF32CD32</color>
+    <color name="limit_warning">#FFFF8C00</color>
+    <color name="other">#607D8B</color>
+    <color name="primary">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="progress_background">#E0E0E0</color>
+    <color name="progress_critical">#F44336</color>
+    <color name="progress_normal">#4CAF50</color>
+    <color name="progress_warning">#FF9800</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="social_media">#E91E63</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="warning">#FF9800</color>
+    <color name="white">#FFFFFFFF</color>
+    <dimen name="fab_margin">16dp</dimen>
+    <string name="active">Active</string>
+    <string name="admob_app_id">ca-app-pub-5009366081102790~4805857974</string>
+    <string name="admob_app_open_id">ca-app-pub-5009366081102790/7737874150</string>
+    <string name="admob_banner_id">ca-app-pub-5009366081102790/5448421036</string>
+    <string name="admob_interstitial_id">ca-app-pub-5009366081102790/3022003014</string>
+    <string name="admob_native_id">ca-app-pub-5009366081102790/2630686002</string>
+    <string name="admob_rewarded_id">ca-app-pub-5009366081102790/2990213424</string>
+    <string name="app_name">Screen Time Tracker</string>
+    <string name="block_message">You\'ve used all allowed time for %s apps today.</string>
+    <string name="block_title">Daily Limit Reached</string>
+    <string name="category_education">Education</string>
+    <string name="category_entertainment">Entertainment</string>
+    <string name="category_other">Other</string>
+    <string name="category_social_media">Social Media</string>
+    <string name="daily_limit">Daily Limit</string>
+    <string name="dashboard_title">Screen Time Dashboard</string>
+    <string name="empty_category">No apps tracked in this category yet</string>
+    <string name="error_loading_data">Error loading data. Please try again.</string>
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="gcm_defaultSenderId" translatable="false">438443938200</string>
+    <string name="google_api_key" translatable="false">AIzaSyCMTW2xT24U-U-sgLhuv9ucA525OXBkpBY</string>
+    <string name="google_app_id" translatable="false">1:438443938200:android:c96e3d62b630fef335dbed</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCMTW2xT24U-U-sgLhuv9ucA525OXBkpBY</string>
+    <string name="google_storage_bucket" translatable="false">device-usage-tracker-cc20b.firebasestorage.app</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="hours">hours</string>
+    <string name="limit_reached">Limit Reached</string>
+    <string name="lorem_ipsum">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam in scelerisque sem. Mauris
+        volutpat, dolor id interdum ullamcorper, risus dolor egestas lectus, sit amet mattis purus
+        dui nec risus. Maecenas non sodales nisi, vel dictum dolor. Class aptent taciti sociosqu ad
+        litora torquent per conubia nostra, per inceptos himenaeos. Suspendisse blandit eleifend
+        diam, vel rutrum tellus vulputate quis. Aliquam eget libero aliquet, imperdiet nisl a,
+        ornare ex. Sed rhoncus est ut libero porta lobortis. Fusce in dictum tellus.\n\n
+        Suspendisse interdum ornare ante. Aliquam nec cursus lorem. Morbi id magna felis. Vivamus
+        egestas, est a condimentum egestas, turpis nisl iaculis ipsum, in dictum tellus dolor sed
+        neque. Morbi tellus erat, dapibus ut sem a, iaculis tincidunt dui. Interdum et malesuada
+        fames ac ante ipsum primis in faucibus. Curabitur et eros porttitor, ultricies urna vitae,
+        molestie nibh. Phasellus at commodo eros, non aliquet metus. Sed maximus nisl nec dolor
+        bibendum, vel congue leo egestas.\n\n
+        Sed interdum tortor nibh, in sagittis risus mollis quis. Curabitur mi odio, condimentum sit
+        amet auctor at, mollis non turpis. Nullam pretium libero vestibulum, finibus orci vel,
+        molestie quam. Fusce blandit tincidunt nulla, quis sollicitudin libero facilisis et. Integer
+        interdum nunc ligula, et fermentum metus hendrerit id. Vestibulum lectus felis, dictum at
+        lacinia sit amet, tristique id quam. Cras eu consequat dui. Suspendisse sodales nunc ligula,
+        in lobortis sem porta sed. Integer id ultrices magna, in luctus elit. Sed a pellentesque
+        est.\n\n
+        Aenean nunc velit, lacinia sed dolor sed, ultrices viverra nulla. Etiam a venenatis nibh.
+        Morbi laoreet, tortor sed facilisis varius, nibh orci rhoncus nulla, id elementum leo dui
+        non lorem. Nam mollis ipsum quis auctor varius. Quisque elementum eu libero sed commodo. In
+        eros nisl, imperdiet vel imperdiet et, scelerisque a mauris. Pellentesque varius ex nunc,
+        quis imperdiet eros placerat ac. Duis finibus orci et est auctor tincidunt. Sed non viverra
+        ipsum. Nunc quis augue egestas, cursus lorem at, molestie sem. Morbi a consectetur ipsum, a
+        placerat diam. Etiam vulputate dignissim convallis. Integer faucibus mauris sit amet finibus
+        convallis.\n\n
+        Phasellus in aliquet mi. Pellentesque habitant morbi tristique senectus et netus et
+        malesuada fames ac turpis egestas. In volutpat arcu ut felis sagittis, in finibus massa
+        gravida. Pellentesque id tellus orci. Integer dictum, lorem sed efficitur ullamcorper,
+        libero justo consectetur ipsum, in mollis nisl ex sed nisl. Donec maximus ullamcorper
+        sodales. Praesent bibendum rhoncus tellus nec feugiat. In a ornare nulla. Donec rhoncus
+        libero vel nunc consequat, quis tincidunt nisl eleifend. Cras bibendum enim a justo luctus
+        vestibulum. Fusce dictum libero quis erat maximus, vitae volutpat diam dignissim.
+    </string>
+    <string name="manage_limits">Manage Limits</string>
+    <string name="minutes">minutes</string>
+    <string name="next">Next</string>
+    <string name="no_usage_data">No usage data available yet. Please use apps for some time.</string>
+    <string name="notification_message">You\'ve used all allowed time for %s apps</string>
+    <string name="notification_title">Screen Time Limit Reached</string>
+    <string name="oem_restriction">Some device manufacturers restrict usage stats access.</string>
+    <string name="permission_message">This app needs usage access permission to track app usage time and enforce screen time limits.</string>
+    <string name="permission_title">Usage Access Required</string>
+    <string name="previous">Previous</string>
+    <string name="project_id" translatable="false">device-usage-tracker-cc20b</string>
+    <string name="remaining">Remaining</string>
+    <string name="reset_to_default">Reset to Default</string>
+    <string name="save">Save</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="settings_title">Screen Time Limits</string>
+    <string name="time_format_hours_minutes">%dh %dm</string>
+    <string name="time_format_minutes">%dm</string>
+    <string name="time_up">Time\'s Up!</string>
+    <string name="used">Used</string>
+    <string name="view_details">View Details</string>
+    <style name="Base.Theme.ScreenTime" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+    </style>
+    <style name="Base.Theme.ScreenTimeTracker" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/accent</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+    </style>
+    <style name="ButtonStyle" parent="Widget.Material3.Button">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="backgroundTint">@color/primary</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+    <style name="CardStyle">
+        <item name="cardCornerRadius">8dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="cardBackgroundColor">@color/card_background</item>
+    </style>
+    <style name="Theme.ScreenTime" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+    </style>
+    <style name="Theme.ScreenTimeTracker" parent="Base.Theme.ScreenTimeTracker"/>
+    <style name="Theme.Splash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/primary</item>
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+    </style>
+</resources>

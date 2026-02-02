@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "438443938200",
+    "project_id": "device-usage-tracker-cc20b",
+    "storage_bucket": "device-usage-tracker-cc20b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:438443938200:android:c96e3d62b630fef335dbed",
+        "android_client_info": {
+          "package_name": "com.screentime.tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMTW2xT24U-U-sgLhuv9ucA525OXBkpBY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
