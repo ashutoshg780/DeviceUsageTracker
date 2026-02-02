@@ -20,6 +20,9 @@ public final class ActivityBlockScreenBinding implements ViewBinding {
   private final RelativeLayout rootView;
 
   @NonNull
+  public final RelativeLayout main;
+
+  @NonNull
   public final TextView tvMessage;
 
   @NonNull
@@ -28,9 +31,10 @@ public final class ActivityBlockScreenBinding implements ViewBinding {
   @NonNull
   public final TextView tvTitle;
 
-  private ActivityBlockScreenBinding(@NonNull RelativeLayout rootView, @NonNull TextView tvMessage,
-      @NonNull TextView tvTimeUp, @NonNull TextView tvTitle) {
+  private ActivityBlockScreenBinding(@NonNull RelativeLayout rootView, @NonNull RelativeLayout main,
+      @NonNull TextView tvMessage, @NonNull TextView tvTimeUp, @NonNull TextView tvTitle) {
     this.rootView = rootView;
+    this.main = main;
     this.tvMessage = tvMessage;
     this.tvTimeUp = tvTimeUp;
     this.tvTitle = tvTitle;
@@ -63,6 +67,8 @@ public final class ActivityBlockScreenBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      RelativeLayout main = (RelativeLayout) rootView;
+
       id = R.id.tv_message;
       TextView tvMessage = ViewBindings.findChildViewById(rootView, id);
       if (tvMessage == null) {
@@ -81,7 +87,7 @@ public final class ActivityBlockScreenBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityBlockScreenBinding((RelativeLayout) rootView, tvMessage, tvTimeUp,
+      return new ActivityBlockScreenBinding((RelativeLayout) rootView, main, tvMessage, tvTimeUp,
           tvTitle);
     }
     String missingId = rootView.getResources().getResourceName(id);

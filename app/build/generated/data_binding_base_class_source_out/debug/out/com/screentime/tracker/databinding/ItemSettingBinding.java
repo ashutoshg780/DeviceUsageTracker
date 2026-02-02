@@ -32,6 +32,9 @@ public final class ItemSettingBinding implements ViewBinding {
   public final EditText etLimit;
 
   @NonNull
+  public final MaterialCardView main;
+
+  @NonNull
   public final Switch switchEnabled;
 
   @NonNull
@@ -41,12 +44,14 @@ public final class ItemSettingBinding implements ViewBinding {
   public final TextView tvLimitLabel;
 
   private ItemSettingBinding(@NonNull MaterialCardView rootView, @NonNull Button btnDecrease,
-      @NonNull Button btnIncrease, @NonNull EditText etLimit, @NonNull Switch switchEnabled,
-      @NonNull TextView tvCategoryName, @NonNull TextView tvLimitLabel) {
+      @NonNull Button btnIncrease, @NonNull EditText etLimit, @NonNull MaterialCardView main,
+      @NonNull Switch switchEnabled, @NonNull TextView tvCategoryName,
+      @NonNull TextView tvLimitLabel) {
     this.rootView = rootView;
     this.btnDecrease = btnDecrease;
     this.btnIncrease = btnIncrease;
     this.etLimit = etLimit;
+    this.main = main;
     this.switchEnabled = switchEnabled;
     this.tvCategoryName = tvCategoryName;
     this.tvLimitLabel = tvLimitLabel;
@@ -97,6 +102,8 @@ public final class ItemSettingBinding implements ViewBinding {
         break missingId;
       }
 
+      MaterialCardView main = (MaterialCardView) rootView;
+
       id = R.id.switch_enabled;
       Switch switchEnabled = ViewBindings.findChildViewById(rootView, id);
       if (switchEnabled == null) {
@@ -116,7 +123,7 @@ public final class ItemSettingBinding implements ViewBinding {
       }
 
       return new ItemSettingBinding((MaterialCardView) rootView, btnDecrease, btnIncrease, etLimit,
-          switchEnabled, tvCategoryName, tvLimitLabel);
+          main, switchEnabled, tvCategoryName, tvLimitLabel);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

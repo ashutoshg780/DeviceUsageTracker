@@ -16,8 +16,12 @@ public final class ContentMainBinding implements ViewBinding {
   @NonNull
   private final ConstraintLayout rootView;
 
-  private ContentMainBinding(@NonNull ConstraintLayout rootView) {
+  @NonNull
+  public final ConstraintLayout main;
+
+  private ContentMainBinding(@NonNull ConstraintLayout rootView, @NonNull ConstraintLayout main) {
     this.rootView = rootView;
+    this.main = main;
   }
 
   @Override
@@ -47,6 +51,8 @@ public final class ContentMainBinding implements ViewBinding {
       throw new NullPointerException("rootView");
     }
 
-    return new ContentMainBinding((ConstraintLayout) rootView);
+    ConstraintLayout main = (ConstraintLayout) rootView;
+
+    return new ContentMainBinding((ConstraintLayout) rootView, main);
   }
 }

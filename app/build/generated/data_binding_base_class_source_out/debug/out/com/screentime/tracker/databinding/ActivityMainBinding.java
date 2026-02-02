@@ -6,6 +6,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.ImageView;
+import android.widget.ProgressBar;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -51,6 +52,9 @@ public final class ActivityMainBinding implements ViewBinding {
   public final CoordinatorLayout main;
 
   @NonNull
+  public final ProgressBar progressBar;
+
+  @NonNull
   public final RecyclerView rvCategories;
 
   @NonNull
@@ -63,8 +67,8 @@ public final class ActivityMainBinding implements ViewBinding {
       @NonNull Button adCallToAction, @NonNull TextView adHeadline, @NonNull ImageView adIcon,
       @NonNull AdView adViewBanner, @NonNull NativeAdView adViewNative,
       @NonNull MaterialButton btnManageLimits, @NonNull CoordinatorLayout main,
-      @NonNull RecyclerView rvCategories, @NonNull MaterialToolbar toolbar,
-      @NonNull TextView tvCategoriesTitle) {
+      @NonNull ProgressBar progressBar, @NonNull RecyclerView rvCategories,
+      @NonNull MaterialToolbar toolbar, @NonNull TextView tvCategoriesTitle) {
     this.rootView = rootView;
     this.adBody = adBody;
     this.adCallToAction = adCallToAction;
@@ -74,6 +78,7 @@ public final class ActivityMainBinding implements ViewBinding {
     this.adViewNative = adViewNative;
     this.btnManageLimits = btnManageLimits;
     this.main = main;
+    this.progressBar = progressBar;
     this.rvCategories = rvCategories;
     this.toolbar = toolbar;
     this.tvCategoriesTitle = tvCategoriesTitle;
@@ -150,6 +155,12 @@ public final class ActivityMainBinding implements ViewBinding {
 
       CoordinatorLayout main = (CoordinatorLayout) rootView;
 
+      id = R.id.progress_bar;
+      ProgressBar progressBar = ViewBindings.findChildViewById(rootView, id);
+      if (progressBar == null) {
+        break missingId;
+      }
+
       id = R.id.rv_categories;
       RecyclerView rvCategories = ViewBindings.findChildViewById(rootView, id);
       if (rvCategories == null) {
@@ -169,8 +180,8 @@ public final class ActivityMainBinding implements ViewBinding {
       }
 
       return new ActivityMainBinding((CoordinatorLayout) rootView, adBody, adCallToAction,
-          adHeadline, adIcon, adViewBanner, adViewNative, btnManageLimits, main, rvCategories,
-          toolbar, tvCategoriesTitle);
+          adHeadline, adIcon, adViewBanner, adViewNative, btnManageLimits, main, progressBar,
+          rvCategories, toolbar, tvCategoriesTitle);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

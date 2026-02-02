@@ -1,19 +1,19 @@
 [
     {
-        "merged": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-debug-68:\\mipmap-mdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-main-70:\\mipmap-mdpi\\ic_launcher_round.webp"
+        "merged": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-debug-68:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-main-70:\\mipmap-hdpi\\ic_launcher.webp"
     },
     {
         "merged": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-debug-68:\\layout_activity_category_detail.xml.flat",
         "source": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-main-70:\\layout\\activity_category_detail.xml"
     },
     {
-        "merged": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-debug-68:\\mipmap-hdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-main-70:\\mipmap-hdpi\\ic_launcher.webp"
+        "merged": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-debug-68:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-main-70:\\mipmap-mdpi\\ic_launcher_round.webp"
     },
     {
-        "merged": "com.screentime.tracker.app-debug-68:/layout_activity_splash.xml.flat",
-        "source": "com.screentime.tracker.app-main-70:/layout/activity_splash.xml"
+        "merged": "com.screentime.tracker.app-debug-68:/layout_activity_main.xml.flat",
+        "source": "com.screentime.tracker.app-main-70:/layout/activity_main.xml"
     },
     {
         "merged": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-debug-68:\\layout_fragment_second.xml.flat",
@@ -104,12 +104,12 @@
         "source": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-main-70:\\mipmap-xxxhdpi\\ic_launcher.webp"
     },
     {
-        "merged": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-debug-68:\\layout_activity_splash.xml.flat",
-        "source": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-main-70:\\layout\\activity_splash.xml"
-    },
-    {
         "merged": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-debug-68:\\layout_item_setting.xml.flat",
         "source": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-main-70:\\layout\\item_setting.xml"
+    },
+    {
+        "merged": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-debug-68:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-main-70:\\layout\\activity_splash.xml"
     },
     {
         "merged": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-debug-68:\\xml_remote_config_defaults.xml.flat",

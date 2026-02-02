@@ -20,12 +20,12 @@
         "source": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-main-70:\\layout\\fragment_first.xml"
     },
     {
-        "merged": "com.screentime.tracker.app-mergeDebugResources-67:/layout/activity_splash.xml",
-        "source": "com.screentime.tracker.app-main-70:/layout/activity_splash.xml"
-    },
-    {
         "merged": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-mergeDebugResources-67:\\layout\\activity_main.xml",
         "source": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-main-70:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.screentime.tracker.app-mergeDebugResources-67:/layout/activity_main.xml",
+        "source": "com.screentime.tracker.app-main-70:/layout/activity_main.xml"
     },
     {
         "merged": "C:\\Users\\ashut\\.gradle\\daemon\\8.14.4\\com.screentime.tracker.app-mergeDebugResources-67:\\layout\\fragment_second.xml",

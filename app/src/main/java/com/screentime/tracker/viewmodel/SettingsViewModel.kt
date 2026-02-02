@@ -29,16 +29,21 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
             _saveSuccess.value = true
         }
     }
-    
+
     fun saveAllPolicies(policies: List<CategoryPolicyEntity>) {
         viewModelScope.launch {
-            policies.forEach { policy ->
+
+            // ✅ Make a safe copy to avoid ConcurrentModificationException
+            val safeList = policies.toList()
+
+            for (policy in safeList) {
                 repository.updatePolicy(policy)
             }
+
             _saveSuccess.value = true
         }
     }
-    
+
     fun resetToDefaults() {
         viewModelScope.launch {
             repository.initializeDefaultPolicies()

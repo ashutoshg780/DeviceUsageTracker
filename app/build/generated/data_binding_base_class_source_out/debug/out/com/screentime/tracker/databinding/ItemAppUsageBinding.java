@@ -25,6 +25,9 @@ public final class ItemAppUsageBinding implements ViewBinding {
   public final ImageView ivAppIcon;
 
   @NonNull
+  public final CardView main;
+
+  @NonNull
   public final ProgressBar progressUsage;
 
   @NonNull
@@ -37,10 +40,11 @@ public final class ItemAppUsageBinding implements ViewBinding {
   public final TextView tvUsageTime;
 
   private ItemAppUsageBinding(@NonNull CardView rootView, @NonNull ImageView ivAppIcon,
-      @NonNull ProgressBar progressUsage, @NonNull TextView tvAppName,
+      @NonNull CardView main, @NonNull ProgressBar progressUsage, @NonNull TextView tvAppName,
       @NonNull TextView tvPackageName, @NonNull TextView tvUsageTime) {
     this.rootView = rootView;
     this.ivAppIcon = ivAppIcon;
+    this.main = main;
     this.progressUsage = progressUsage;
     this.tvAppName = tvAppName;
     this.tvPackageName = tvPackageName;
@@ -80,6 +84,8 @@ public final class ItemAppUsageBinding implements ViewBinding {
         break missingId;
       }
 
+      CardView main = (CardView) rootView;
+
       id = R.id.progress_usage;
       ProgressBar progressUsage = ViewBindings.findChildViewById(rootView, id);
       if (progressUsage == null) {
@@ -104,7 +110,7 @@ public final class ItemAppUsageBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ItemAppUsageBinding((CardView) rootView, ivAppIcon, progressUsage, tvAppName,
+      return new ItemAppUsageBinding((CardView) rootView, ivAppIcon, main, progressUsage, tvAppName,
           tvPackageName, tvUsageTime);
     }
     String missingId = rootView.getResources().getResourceName(id);

@@ -24,12 +24,16 @@ public final class FragmentSecondBinding implements ViewBinding {
   public final Button buttonSecond;
 
   @NonNull
+  public final NestedScrollView main;
+
+  @NonNull
   public final TextView textviewSecond;
 
   private FragmentSecondBinding(@NonNull NestedScrollView rootView, @NonNull Button buttonSecond,
-      @NonNull TextView textviewSecond) {
+      @NonNull NestedScrollView main, @NonNull TextView textviewSecond) {
     this.rootView = rootView;
     this.buttonSecond = buttonSecond;
+    this.main = main;
     this.textviewSecond = textviewSecond;
   }
 
@@ -66,13 +70,16 @@ public final class FragmentSecondBinding implements ViewBinding {
         break missingId;
       }
 
+      NestedScrollView main = (NestedScrollView) rootView;
+
       id = R.id.textview_second;
       TextView textviewSecond = ViewBindings.findChildViewById(rootView, id);
       if (textviewSecond == null) {
         break missingId;
       }
 
-      return new FragmentSecondBinding((NestedScrollView) rootView, buttonSecond, textviewSecond);
+      return new FragmentSecondBinding((NestedScrollView) rootView, buttonSecond, main,
+          textviewSecond);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));
